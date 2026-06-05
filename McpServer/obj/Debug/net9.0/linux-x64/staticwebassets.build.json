@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "7zN7G11FK7mkXpIrReFk5OxbgzV67IKU6gqzJT9dzL0=",
+  "Source": "SampleMcpServer",
+  "BasePath": "_content/SampleMcpServer",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
